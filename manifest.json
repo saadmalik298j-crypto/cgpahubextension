@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "CGPAHub – CGPA to Percentage Converter",
+  "version": "1.0.0",
+  "description": "Premium bidirectional CGPA to Percentage converter with futuristic design and offline support.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "permissions": []
+}

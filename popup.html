@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CGPA to Percentage Converter</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="dark-mode">
+    <div class="app-container">
+        <header>
+            <div class="logo-section">
+                <img src="icon.png" alt="CGPAHub Logo" class="logo floating">
+                <div class="brand-text">
+                    <h1>CGPA<span>Hub</span></h1>
+                    <p>Precise Converter</p>
+                </div>
+            </div>
+            <button id="theme-toggle" class="theme-btn" title="Toggle Light/Dark Mode">
+                <svg class="sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                <svg class="moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </button>
+        </header>
+
+        <main>
+            <section class="config-panel glass-card">
+                <div class="input-group">
+                    <label for="scale-select">Grading Scale</label>
+                    <select id="scale-select">
+                        <option value="10">10 Point Scale (Standard)</option>
+                        <option value="5">5 Point Scale</option>
+                        <option value="4">4 Point Scale (US/Global)</option>
+                        <option value="custom">Custom Scale</option>
+                    </select>
+                </div>
+                <div id="custom-scale-container" class="input-group hidden">
+                    <label for="custom-scale-input">Max Scale Value</label>
+                    <input type="number" id="custom-scale-input" placeholder="e.g., 8.0" step="0.1" min="1">
+                </div>
+            </section>
+
+            <section class="converter-box">
+                <div class="conversion-card glass-card floating-slow">
+                    <div class="field">
+                        <label for="cgpa-input">CGPA</label>
+                        <input type="number" id="cgpa-input" placeholder="0.00" step="0.01" min="0">
+                        <span class="helper">Enter your CGPA</span>
+                    </div>
+                    
+                    <div class="swap-icon">
+                        <div class="arrow-down"></div>
+                        <div class="arrow-up"></div>
+                    </div>
+
+                    <div class="field">
+                        <label for="percentage-input">Percentage (%)</label>
+                        <input type="number" id="percentage-input" placeholder="0.00" step="0.01" min="0" max="100">
+                        <span class="helper">Enter Percentage</span>
+                    </div>
+                </div>
+
+                <div id="result-display" class="result-area glass-card">
+                    <div class="result-content">
+                        <span class="result-label">Calculated Result</span>
+                        <div class="result-value-container">
+                            <span id="final-result">---</span>
+                            <span id="unit-label"></span>
+                        </div>
+                        <p id="formula-hint" class="formula-text">Result will appear as you type.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-links">
+                <a href="https://cgpahub.com" target="_blank" class="hub-link">Visit CGPAHub.com</a>
+            </div>
+            <div class="tagline">Offline Ready • Precise • Fast</div>
+        </footer>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
